@@ -1,0 +1,81 @@
+---
+import heroBg from '../assets/hero-bg.jpg';
+---
+
+<section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <!-- Background image -->
+  <div class="absolute inset-0 z-0">
+    <img
+      src={heroBg.src}
+      alt="Gym Dallas interior"
+      class="w-full h-full object-cover object-center"
+      width={heroBg.width}
+      height={heroBg.height}
+    />
+    <!-- Dark overlay with red gradient at bottom -->
+    <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-[#0A0A0A]"></div>
+    <!-- Red glow accent -->
+    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-[#DC2626]/20 blur-[120px] rounded-full"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+    <!-- Eyebrow -->
+    <p class="text-[#DC2626] text-sm font-semibold tracking-[0.3em] uppercase mb-6">
+      Quillacollo · Bolivia
+    </p>
+
+    <!-- Main headline -->
+    <h1
+      class="font-display text-[clamp(4rem,12vw,9rem)] leading-none tracking-wide text-white uppercase mb-6"
+      style="font-family: 'Bebas Neue', sans-serif;"
+    >
+      Forja tu<br />
+      <span class="text-[#DC2626]">Mejor</span> Versión
+    </h1>
+
+    <!-- Subheadline -->
+    <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+      El gimnasio de alta performance que Quillacollo estaba esperando. Equipamiento profesional, entrenadores certificados y una comunidad que te impulsa al límite.
+    </p>
+
+    <!-- CTA Buttons -->
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <a
+        href="#ubicacion"
+        class="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-semibold text-lg px-10 py-4 rounded-sm transition-all duration-300 tracking-wide uppercase"
+      >
+        Ver Ubicación
+      </a>
+      <a
+        href="#membresias"
+        class="border border-white/30 hover:border-[#DC2626] text-white font-semibold text-lg px-10 py-4 rounded-sm transition-all duration-300 tracking-wide uppercase hover:text-[#DC2626]"
+      >
+        Ver Membresías
+      </a>
+    </div>
+
+    <!-- Stats bar -->
+    <div class="mt-20 grid grid-cols-3 gap-8 max-w-lg mx-auto border-t border-white/10 pt-10">
+      <div>
+        <p class="text-[#DC2626] text-3xl font-bold" style="font-family: 'Bebas Neue', sans-serif;">500+</p>
+        <p class="text-gray-400 text-xs uppercase tracking-widest mt-1">Miembros activos</p>
+      </div>
+      <div>
+        <p class="text-[#DC2626] text-3xl font-bold" style="font-family: 'Bebas Neue', sans-serif;">5★</p>
+        <p class="text-gray-400 text-xs uppercase tracking-widest mt-1">Calificación</p>
+      </div>
+      <div>
+        <p class="text-[#DC2626] text-3xl font-bold" style="font-family: 'Bebas Neue', sans-serif;">12+</p>
+        <p class="text-gray-400 text-xs uppercase tracking-widest mt-1">Equipos premium</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+    <svg class="w-6 h-6 text-white/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+    </svg>
+  </div>
+</section>

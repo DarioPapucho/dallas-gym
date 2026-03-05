@@ -1,0 +1,150 @@
+---
+const plans = [
+  {
+    name: 'Básico',
+    price: '120',
+    period: 'mes',
+    description: 'Ideal para comenzar tu transformación con acceso a todo el equipamiento.',
+    features: [
+      'Acceso de lunes a viernes',
+      'Zona de pesas y cardio',
+      'Vestuarios y duchas',
+      'Seguimiento de progreso básico',
+      'Acceso de 6am a 10pm',
+    ],
+    cta: 'Empezar ahora',
+    highlighted: false,
+  },
+  {
+    name: 'Pro',
+    price: '200',
+    period: 'mes',
+    description: 'El plan más popular. Máxima flexibilidad con acceso completo.',
+    features: [
+      'Acceso los 7 días de la semana',
+      'Todo lo del plan Básico',
+      'Zona funcional y CrossFit',
+      '1 sesión mensual con entrenador',
+      'Acceso 5am a 11pm',
+      'App de seguimiento premium',
+    ],
+    cta: 'Elegir Pro',
+    highlighted: true,
+  },
+  {
+    name: 'Elite',
+    price: '350',
+    period: 'mes',
+    description: 'La experiencia total. Entrenamiento personalizado y sin límites.',
+    features: [
+      'Acceso ilimitado 24/7',
+      'Todo lo del plan Pro',
+      '4 sesiones mensuales personalizadas',
+      'Plan nutricional incluido',
+      'Acceso a clases grupales',
+      'Prioridad en reservas',
+      'Toalla y casillero personal',
+    ],
+    cta: 'Ser Elite',
+    highlighted: false,
+  },
+];
+---
+
+<section id="membresias" class="py-24 bg-[#0A0A0A]">
+  <div class="max-w-7xl mx-auto px-6">
+    <!-- Header -->
+    <div class="text-center mb-16">
+      <p class="text-[#DC2626] text-sm font-semibold tracking-[0.3em] uppercase mb-4">Membresías</p>
+      <h2
+        class="text-white text-[clamp(2.5rem,6vw,5rem)] leading-none uppercase mb-4"
+        style="font-family: 'Bebas Neue', sans-serif;"
+      >
+        Elige tu Plan
+      </h2>
+      <p class="text-gray-400 text-lg max-w-xl mx-auto">
+        Sin contratos de permanencia. Sin letras pequeñas. Solo resultados.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+      {plans.map((plan) => (
+        <div
+          class={`relative rounded-sm flex flex-col transition-all duration-300 group
+            ${plan.highlighted
+              ? 'bg-[#DC2626] shadow-[0_0_60px_rgba(220,38,38,0.3)]'
+              : 'bg-[#141414] border border-white/5 hover:border-[#DC2626]/40 hover:shadow-[0_0_30px_rgba(220,38,38,0.1)]'
+            }`}
+        >
+          {plan.highlighted && (
+            <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+              <span class="bg-white text-[#DC2626] text-xs font-bold px-4 py-1.5 rounded-full uppercase tracking-wider">
+                Más popular
+              </span>
+            </div>
+          )}
+
+          <div class="p-8 flex flex-col flex-1">
+            <!-- Plan name -->
+            <p
+              class={`text-sm font-semibold tracking-[0.3em] uppercase mb-2 ${plan.highlighted ? 'text-white/70' : 'text-[#DC2626]'}`}
+            >
+              {plan.name}
+            </p>
+
+            <!-- Price -->
+            <div class="flex items-end gap-1 mb-4">
+              <span class={`text-sm font-medium ${plan.highlighted ? 'text-white/70' : 'text-gray-400'}`}>Bs.</span>
+              <span
+                class={`text-6xl font-bold leading-none ${plan.highlighted ? 'text-white' : 'text-white'}`}
+                style="font-family: 'Bebas Neue', sans-serif;"
+              >
+                {plan.price}
+              </span>
+              <span class={`text-sm mb-2 ${plan.highlighted ? 'text-white/70' : 'text-gray-400'}`}>/{plan.period}</span>
+            </div>
+
+            <!-- Description -->
+            <p class={`text-sm mb-8 leading-relaxed ${plan.highlighted ? 'text-white/80' : 'text-gray-400'}`}>
+              {plan.description}
+            </p>
+
+            <!-- Features -->
+            <ul class="space-y-3 mb-8 flex-1">
+              {plan.features.map((feature) => (
+                <li class="flex items-start gap-3">
+                  <svg
+                    class={`w-4 h-4 mt-0.5 flex-shrink-0 ${plan.highlighted ? 'text-white' : 'text-[#DC2626]'}`}
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                  >
+                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                  </svg>
+                  <span class={`text-sm ${plan.highlighted ? 'text-white/90' : 'text-gray-300'}`}>{feature}</span>
+                </li>
+              ))}
+            </ul>
+
+            <!-- CTA -->
+            <a
+              href="#ubicacion"
+              class={`block text-center font-semibold py-4 px-6 rounded-sm transition-all duration-300 uppercase tracking-wide text-sm
+                ${plan.highlighted
+                  ? 'bg-white text-[#DC2626] hover:bg-gray-100'
+                  : 'bg-[#DC2626] text-white hover:bg-[#B91C1C]'
+                }`}
+            >
+              {plan.cta}
+            </a>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Note -->
+    <p class="text-center text-gray-500 text-sm mt-8">
+      * Precios en bolivianos (Bs.). Membresía mensual renovable. Consulta disponibilidad de clases grupales.
+    </p>
+  </div>
+</section>

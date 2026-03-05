@@ -1,11 +1,61 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Hero from '../components/Hero.astro';
+import Services from '../components/Services.astro';
+import Equipment from '../components/Equipment.astro';
+import Gallery from '../components/Gallery.astro';
+import Location from '../components/Location.astro';
+import FAQ from '../components/FAQ.astro';
+import CTABanner from '../components/CTABanner.astro';
 ---
 
 <Layout>
-	<Welcome />
+  <!-- Sticky nav -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0A0A0A]/80 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2 group">
+        <span
+          class="text-white text-2xl tracking-widest uppercase group-hover:text-[#DC2626] transition-colors"
+          style="font-family: 'Bebas Neue', sans-serif;"
+        >
+          GYM <span class="text-[#DC2626] group-hover:text-white transition-colors">DALLAS</span>
+        </span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <div class="hidden md:flex items-center gap-8">
+        {[
+          { href: '#membresias', label: 'Membresías' },
+          { href: '#instalaciones', label: 'Instalaciones' },
+          { href: '#galeria', label: 'Galería' },
+          { href: '#preguntas', label: 'FAQ' },
+        ].map((link) => (
+          <a
+            href={link.href}
+            class="text-gray-400 hover:text-white text-sm font-medium transition-colors uppercase tracking-wide"
+          >
+            {link.label}
+          </a>
+        ))}
+      </div>
+
+      <!-- CTA -->
+      <a
+        href="#ubicacion"
+        class="bg-[#DC2626] hover:bg-[#B91C1C] text-white text-sm font-semibold px-6 py-2.5 rounded-sm transition-colors uppercase tracking-wide"
+      >
+        Ver Ubicación
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <Hero />
+    <Services />
+    <Equipment />
+    <Gallery />
+    <Location />
+    <FAQ />
+    <CTABanner />
+  </main>
 </Layout>

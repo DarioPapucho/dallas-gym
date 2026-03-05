@@ -1,0 +1,106 @@
+---
+const faqs = [
+  {
+    question: '¿Cuándo abre Gym Dallas?',
+    answer: 'Gym Dallas está próximo a abrir sus puertas en Quillacollo. Regístrate para recibir la fecha de apertura oficial y beneficios exclusivos para los primeros miembros.',
+  },
+  {
+    question: '¿Qué incluye la membresía?',
+    answer: 'Todas las membresías incluyen acceso a la zona de pesas, cardio y vestuarios. Los planes Pro y Elite incluyen acceso a la zona funcional, sesiones con entrenador y app de seguimiento. Consulta la sección de membresías para ver todos los detalles.',
+  },
+  {
+    question: '¿Necesito experiencia previa para unirme?',
+    answer: 'Para nada. Gym Dallas está abierto a todos los niveles, desde principiantes hasta atletas avanzados. Nuestros entrenadores certificados están disponibles para guiarte desde el primer día.',
+  },
+  {
+    question: '¿Hay contratos de permanencia?',
+    answer: 'No. Todas nuestras membresías son mensuales y renovables sin compromisos de permanencia. Puedes cancelar cuando lo desees, sin penalidades.',
+  },
+  {
+    question: '¿Tienen clases grupales?',
+    answer: 'Sí. Los planes Pro y Elite incluyen acceso a clases grupales de funcional, cardio y entrenamiento de fuerza. El horario completo de clases estará disponible desde la apertura.',
+  },
+  {
+    question: '¿Cómo puedo contactarles?',
+    answer: 'Puedes encontrarnos en nuestro TikTok @gym.dallas o visitarnos directamente en nuestras instalaciones en Quillacollo. También puedes escribirnos por WhatsApp para consultas y reservas.',
+  },
+];
+---
+
+<section id="preguntas" class="py-24 bg-[#0A0A0A]">
+  <div class="max-w-4xl mx-auto px-6">
+    <!-- Header -->
+    <div class="text-center mb-16">
+      <p class="text-[#DC2626] text-sm font-semibold tracking-[0.3em] uppercase mb-4">FAQ</p>
+      <h2
+        class="text-white text-[clamp(2.5rem,6vw,5rem)] leading-none uppercase mb-4"
+        style="font-family: 'Bebas Neue', sans-serif;"
+      >
+        Preguntas <span class="text-[#DC2626]">Frecuentes</span>
+      </h2>
+      <p class="text-gray-400 text-lg">
+        Todo lo que necesitas saber antes de empezar.
+      </p>
+    </div>
+
+    <!-- Accordion -->
+    <div class="space-y-3" id="faq-accordion">
+      {faqs.map((faq, i) => (
+        <div
+          class="faq-item bg-[#141414] border border-white/5 rounded-sm overflow-hidden"
+          data-index={i}
+        >
+          <button
+            class="faq-trigger w-full flex items-center justify-between gap-4 p-6 text-left hover:bg-[#1A1A1A] transition-colors duration-200"
+            aria-expanded="false"
+          >
+            <span class="text-white font-semibold text-sm sm:text-base leading-snug pr-2">
+              {faq.question}
+            </span>
+            <span class="faq-icon flex-shrink-0 w-6 h-6 rounded-full border border-white/20 flex items-center justify-center transition-all duration-300">
+              <svg class="w-3 h-3 text-[#DC2626] transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-body overflow-hidden max-h-0 transition-[max-height] duration-300 ease-in-out">
+            <p class="text-gray-400 text-sm leading-relaxed px-6 pb-6">
+              {faq.answer}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  const items = document.querySelectorAll('.faq-item');
+
+  items.forEach((item) => {
+    const trigger = item.querySelector('.faq-trigger') as HTMLButtonElement;
+    const body = item.querySelector('.faq-body') as HTMLElement;
+    const icon = item.querySelector('.faq-icon svg') as SVGElement;
+
+    trigger.addEventListener('click', () => {
+      const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+      // Close all items
+      items.forEach((other) => {
+        const otherTrigger = other.querySelector('.faq-trigger') as HTMLButtonElement;
+        const otherBody = other.querySelector('.faq-body') as HTMLElement;
+        const otherIcon = other.querySelector('.faq-icon svg') as SVGElement;
+        otherTrigger.setAttribute('aria-expanded', 'false');
+        otherBody.style.maxHeight = '0px';
+        otherIcon.style.transform = 'rotate(0deg)';
+      });
+
+      // Open clicked if it was closed
+      if (!isOpen) {
+        trigger.setAttribute('aria-expanded', 'true');
+        body.style.maxHeight = body.scrollHeight + 'px';
+        icon.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+</script>

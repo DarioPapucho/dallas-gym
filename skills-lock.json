@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "skills": {
+    "astro": {
+      "source": "astrolicious/agent-skills",
+      "sourceType": "github",
+      "computedHash": "ab44e2f297b232ff433e219664ee7df199bd8dd1dff4b8ee42408b880e8d7359"
+    },
+    "astro-framework": {
+      "source": "delineas/astro-framework-agents",
+      "sourceType": "github",
+      "computedHash": "009dd46bb418abc15db4402ef94b71dc65be01d90ca0193ab94763a60e07096a"
+    },
+    "canghe-image-gen": {
+      "source": "freestylefly/canghe-skills",
+      "sourceType": "github",
+      "computedHash": "0831f8927acb6e4181fa455e31622e538c3f8ff88345a342ab472dec174f5b0b"
+    },
+    "color-palette": {
+      "source": "jezweb/claude-skills",
+      "sourceType": "github",
+      "computedHash": "420858aa3619b755f6de3037cb85c0546e5d665c9c4cc391769fbd7ab08de4de"
+    },
+    "colorize": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "computedHash": "c7ade3015517ee497c77c39285b25984f52e7948fd6164c3a85f717d6f8ecca9"
+    },
+    "conversion-copywriting": {
+      "source": "guia-matthieu/clawfu-skills",
+      "sourceType": "github",
+      "computedHash": "bb6e50892960c4f1d1c375a11863b357d4319fb3f004bf8b894b861f042fd0ae"
+    },
+    "copywriting": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "computedHash": "caac2578ad3d4c840b6090a0bde924ca14412773a654523215d78e618d6d1b45"
+    },
+    "direct-response-copy": {
+      "source": "sanky369/vibe-building-skills",
+      "sourceType": "github",
+      "computedHash": "0578ce3cd08f11a57a42f9806427994e23ebed3582917d465f0561a6ffa5f6be"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "computedHash": "25872a21881a950edc3db1f3329664d60405d539660ce05b3265db2de06a7dfd"
+    },
+    "refactoring-ui": {
+      "source": "wondelai/skills",
+      "sourceType": "github",
+      "computedHash": "e531f4c31d5765b137a0af61e7c99db088b0f91261bd8a50b8f543fd3f619287"
+    },
+    "solo-landing-gen": {
+      "source": "fortunto2/solo-factory",
+      "sourceType": "github",
+      "computedHash": "35f092a9eff2413dd96d91d101414bce54fb6dd95b6d77c796c02db9be27831a"
+    },
+    "ui-design-system": {
+      "source": "samhvw8/dot-claude",
+      "sourceType": "github",
+      "computedHash": "da805b478040b37f22d4ca74134bdad1f281f390f605fda2add000fec01df3c7"
+    },
+    "ui-ux-designer": {
+      "source": "lotosbin/claude-skills",
+      "sourceType": "github",
+      "computedHash": "dd0a1b69d9e3abbdc4ccc8ebdde663ab7e01df70f433b8695c06b9cd7d089df6"
+    }
+  }
+}
