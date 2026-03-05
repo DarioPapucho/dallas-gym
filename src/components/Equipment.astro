@@ -2,33 +2,43 @@
 const facilities = [
   {
     icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 10h4m10 0h4M7 10V7a1 1 0 011-1h8a1 1 0 011 1v3m-10 0v4a1 1 0 001 1h8a1 1 0 001-1v-4M7 10h10" /></svg>`,
-    title: 'Zona de Pesas Libres',
-    description: 'Mancuernas desde 2 hasta 50 kg, barras olímpicas, discos de hierro y bancos de entrenamiento profesional.',
+    title: 'Musculación',
+    description: 'Mancuernas, barras olímpicas, máquinas guiadas y bancos profesionales para desarrollar fuerza y masa muscular.',
   },
   {
     icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>`,
-    title: 'Zona de Cardio',
-    description: 'Cintas caminadoras, bicicletas estáticas, elípticas y remos de última generación con pantallas integradas.',
+    title: 'Cardio',
+    description: 'Cintas caminadoras, bicicletas estáticas, elípticas y equipos de última generación para mejorar tu resistencia.',
+  },
+  {
+    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" /></svg>`,
+    title: 'Aeróbicos',
+    description: 'Clases grupales de alto y bajo impacto para quemar calorías, mejorar la coordinación y mantener la energía al máximo.',
+  },
+  {
+    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>`,
+    title: 'Full Combat',
+    description: 'Entrenamiento de combate integral con saco, guantes y técnicas de golpeo para potencia, agilidad y defensa personal.',
+  },
+  {
+    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" /></svg>`,
+    title: 'Zumba',
+    description: 'Clases de baile fitness con ritmos latinos y música energética. La forma más divertida de mantenerte en forma.',
   },
   {
     icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 10h16M4 14h16M4 18h16" /></svg>`,
-    title: 'Zona Funcional',
-    description: 'Racks de CrossFit, cuerdas de battle, cajas de salto, kettlebells y todo para entrenamiento funcional de alto nivel.',
-  },
-  {
-    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18" /></svg>`,
-    title: 'Máquinas Guiadas',
-    description: 'Más de 20 máquinas de musculación guiada para trabajar cada grupo muscular con precisión y seguridad.',
+    title: 'CrossFit',
+    description: 'Racks, cuerdas de battle, cajas de salto, kettlebells y movimientos funcionales de alta intensidad para resultados reales.',
   },
   {
     icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" /></svg>`,
-    title: 'Vestuarios Premium',
-    description: 'Vestuarios amplios con casilleros individuales, duchas calientes, secadores y área de aseo personal.',
+    title: 'Calistenia',
+    description: 'Barras de dominadas, paralelas y anillas para dominar el peso corporal y construir una fuerza funcional sólida.',
   },
   {
-    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>`,
-    title: 'Seguimiento Digital',
-    description: 'App propia para registrar rutinas, medir progreso, planificar entrenamientos y conectar con tu entrenador.',
+    icon: `<svg fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-8 h-8"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>`,
+    title: 'Artes Marciales Mixtas',
+    description: 'Área especializada para MMA con tatami, entrenamiento técnico en striking, grappling y acondicionamiento físico.',
   },
 ];
 ---
@@ -42,7 +52,7 @@ const facilities = [
         class="text-white text-[clamp(2.5rem,6vw,5rem)] leading-none uppercase mb-4"
         style="font-family: 'Bebas Neue', sans-serif;"
       >
-        Equipamiento de <span class="text-[#DC2626]">Primera</span>
+        8 Áreas de <span class="text-[#DC2626]">Entrenamiento</span>
       </h2>
       <p class="text-gray-400 text-lg max-w-xl mx-auto">
         Todo lo que necesitas para alcanzar tus metas, bajo un mismo techo.
